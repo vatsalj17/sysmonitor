@@ -4,8 +4,8 @@ import pandas as pd
 plt.ion() # interactive
 fig, axes = plt.subplots()
 
-cpu, = axes.plot([], [], label="CPU")
 ram, = axes.plot([], [], label="RAM")
+cpu, = axes.plot([], [], label="CPU")
 axes.set_title("CPU & RAM monitoring")
 axes.set_xlabel("Time(s)")
 axes.set_ylabel("Usage%")
